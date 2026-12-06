@@ -1,4 +1,4 @@
-# Unraid Boot Backup Suite
+# Unraid Boot Backup and Scrub Suite
 
 A comprehensive backup and recovery solution for Unraid USB boot drives, providing automated local backups and a bootable emergency recovery environment.
 
